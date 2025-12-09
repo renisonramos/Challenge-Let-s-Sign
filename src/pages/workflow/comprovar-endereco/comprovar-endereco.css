@@ -1,0 +1,163 @@
+.endereco-container {
+  height: 100%;
+}
+
+.endereco-section {
+  height: 100%;
+}
+
+.comprovante-endereco-img, .preview-image {
+  height: 100%;
+  border-radius: 8px;
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+  transform-style: preserve-3d;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #fff;
+}
+
+.comprovante-endereco-img:hover,
+.preview-image:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12), 0 6px 6px rgba(0, 0, 0, 0.06);
+}
+
+.img-area {
+  position: relative;
+  overflow: hidden;
+  height: 300px;
+}
+
+
+/* Arquivo Selecionado */
+.selected-file-container {
+  margin: 15px 0;
+  height: 40%;
+  padding: 10px;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid #dee2e6;
+}
+
+.file-name {
+  flex-grow: 1;
+  font-family: 'Mulish';
+  color: white;
+  font-size: 0.9em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 200px;
+}
+
+.btn-confirmar,
+.btn-escolher-outro {
+  padding: 5px 12px;
+  font-size: 0.8em;
+  font-family: 'Mulish';
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-confirmar {
+  background-color: #29c57c;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  color: white;
+}
+
+.btn-confirmar:hover {
+  background-color: var(--dark-green);
+}
+
+.btn-escolher-outro {
+  background-color: var(--dark-gray);
+  color: white;
+}
+
+.btn-escolher-outro:hover {
+  background-color: #5a6268;
+}
+
+/* Responsividade */
+/* Tablet Landscape (1200px) */
+@media (max-width: 1200px) {
+  .comprovante-endereco-img,
+  .preview-image {
+    height: 280px !important;
+  }
+}
+
+/* Tablet Portrait (992px) */
+@media (max-width: 992px) {
+  .comprovante-endereco-img,
+  .preview-image {
+    height: 250px !important;
+  }
+}
+
+/* Mobile Landscape (768px) */
+@media (max-width: 768px) {
+  .comprovante-endereco-img,
+  .preview-image {
+    height: 200px !important;
+  }
+  
+  .img-area {
+    padding: 0 var(--spacing-sm);
+  }
+
+  .selected-file-container {
+    height: auto;
+    padding: 8px;
+  }
+  
+  .selected-file-container .d-flex {
+    flex-direction: column; /* Empilha os elementos verticalmente */
+    gap: 10px;
+    align-items: stretch; /* Estica os itens para ocupar a largura */
+  }
+  
+  .file-name {
+    max-width: 100%; /* Ocupa toda a largura disponível */
+    text-align: center;
+    white-space: normal; /* Permite quebra de linha */
+    margin-bottom: 5px;
+  }
+  
+  .btn-confirmar,
+  .btn-escolher-outro {
+    width: 100%; /* Botões ocupam toda a largura */
+    padding: 8px 12px; /* Aumenta um pouco o padding para melhor toque */
+  }
+}
+
+/* Mobile Portrait (576px) */
+@media (max-width: 576px) {
+  .comprovante-endereco-img,
+  .preview-image {
+    height: 160px !important;
+  }
+}
+
+/* Celulares pequenos (375px) */
+@media (max-width: 375px) {
+  .comprovante-endereco-img,
+  .preview-image {
+    height: 160px !important;
+  }
+  
+  .img-area {
+    padding: 0 var(--spacing-xs);
+  }
+
+  .file-name {
+    font-size: 0.8em; /* Reduz um pouco o tamanho da fonte */
+  }
+  
+  .btn-confirmar,
+  .btn-escolher-outro {
+    font-size: 0.75em; /* Reduz o tamanho da fonte dos botões */
+  }
+}

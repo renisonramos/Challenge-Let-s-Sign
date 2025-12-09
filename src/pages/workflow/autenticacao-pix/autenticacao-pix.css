@@ -1,0 +1,92 @@
+.pix-container {
+    height: 100%;
+}
+
+.steps-wrapper {
+    height: 100%;
+}
+
+.img-and-step {
+    height: 300px;
+}
+
+.step-img {
+    transition: opacity 0.5s ease;
+    position: absolute;
+    height: 170px;
+    width: auto;
+}
+
+.step-img.active {
+    opacity: 1;
+    position: relative;
+}
+
+.step-img.d-none {
+    opacity: 0;
+    display: none;
+}
+
+.step-text {
+    display: none;
+    transition: opacity 0.3s ease;
+}
+
+.step-text.active {
+    display: block;
+    opacity: 1;
+}
+
+.img-area {
+    position: relative;
+}
+
+/* Indicador de passos */
+.steps-indicator {
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.step-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #ddd;
+    transition: all 0.3s ease;
+}
+
+.step-dot.active {
+    background-color: #666;
+    transform: scale(1.2);
+}
+
+/* Nova classe para o botão no passo 3 */
+.lets-sign-btn.confirm-step {
+    background-color: transparent!important; 
+    border-color: var(--light-blue)!important;
+    color: var(--light-blue);
+}
+
+/* Esconder indicador quando necessário */
+.steps-indicator.d-none-indicator {
+    display: none !important;
+}
+
+/* DevBypass */
+.dev-bypass {
+    font-size: 16px;
+    color: #979797;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin: 5px auto 0;
+    padding: 2px;
+    transition: color 0.2s;
+    display: none; 
+}
+
+.dev-bypass:hover {
+    color: #007bff;
+    text-decoration: underline;
+}
